@@ -1,0 +1,16 @@
+<Solution>
+
+  <Folder Name="/src/">
+    <Project Path="src/femheat.csproj" />
+  </Folder>
+
+  <Folder Name="/book/">
+    <Project Path="book/Book.csproj" />
+  </Folder>
+
+  <Folder Name="/Lib/Flee/">
+    <Project Path="Lib/Flee/src/Flee/Flee.csproj" />
+    <Project Path="Lib/Flee/test/Flee.Test/Flee.Test.csproj" />
+  </Folder>
+
+</Solution>
